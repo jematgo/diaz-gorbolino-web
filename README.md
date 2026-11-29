@@ -1,28 +1,116 @@
-# Díaz Gorbolino — sitio web estático
+# Díaz & Gorbolino | Estudio Jurídico
 
-Landing institucional de derecho laboral argentino, con secciones diferenciadas para trabajadores y empresas. El único canal de contacto del sitio es WhatsApp.
+Sitio web institucional del estudio jurídico **Díaz & Gorbolino**, especializado en derecho laboral argentino. El proyecto tiene como objetivo ofrecer una presencia digital profesional, moderna y accesible, facilitando el contacto entre el estudio y las personas o empresas que requieren asesoramiento jurídico.
 
-## Antes de publicar
+**Sitio web:** https://diazgorbolino.com/
 
-1. Abrí `index.html` y `styles.css` si querés revisar el contenido y el diseño.
-2. Reemplazá **todas** las apariciones de `549XXXXXXXXXX` por el número real de WhatsApp del estudio, con código de país y área, sin `+`, espacios ni guiones. Ejemplo de formato: `54911XXXXXXXX` (no uses este ejemplo como número real).
-3. Reemplazá los textos entre corchetes con dirección, horarios y ubicación reales, o eliminá esos bloques si todavía no están definidos.
-4. Revisá que las áreas de práctica y los textos describan servicios que el estudio efectivamente presta.
+---
 
-## Probar en la computadora
+## 1. Descripción del proyecto
 
-Doble clic en `index.html` para abrirlo en el navegador. Para una vista previa local más cómoda, abrí la carpeta con Visual Studio Code y usá la extensión Live Server.
+El sitio fue desarrollado para comunicar la identidad institucional del estudio, presentar sus áreas de práctica y facilitar el acceso a sus canales de contacto.
 
-## Publicar gratis con GitHub Pages
+La propuesta visual combina una estética sobria y contemporánea, con una paleta de colores inspirada en tonos azul petróleo, elementos gráficos sutiles y tipografías que transmiten profesionalismo, confianza y claridad.
 
-1. Creá un repositorio nuevo en GitHub.
-2. Subí directamente el contenido de esta carpeta (no el ZIP ni la carpeta contenedora): `index.html`, `styles.css`, `script.js` y `_headers`.
-3. En GitHub, entrá a **Settings → Pages**.
-4. En **Build and deployment**, elegí **Deploy from a branch**, rama `main` y carpeta `/ (root)`, y guardá.
-5. Esperá a que GitHub genere la dirección pública.
+El diseño prioriza la experiencia del usuario, la navegación intuitiva y la adaptación a distintos dispositivos.
 
-Este sitio es estático: no necesita funciones de servidor, base de datos, formulario, Turnstile, Resend ni variables secretas. Los botones de WhatsApp abrirán el chat cuando completes el número real.
+## 2. Secciones del sitio
 
-## Cloudflare Pages
+El sitio web está organizado en las siguientes secciones:
 
-También podés importar el mismo repositorio en Cloudflare Pages. Como no hay proceso de compilación, dejá el comando de build vacío y el directorio de salida como `/` si subís estos archivos a la raíz.
+- **Inicio:** presentación institucional y propuesta de valor del estudio.
+- **Sobre nosotros:** información sobre el estudio y su enfoque profesional.
+- **Áreas de práctica:** presentación de los servicios y especialidades jurídicas.
+- **Casos de éxito:** sección de contenidos audiovisuales vinculados con experiencias y resultados profesionales autorizados.
+- **Ubicación:** integración de Google Maps para facilitar la localización del estudio.
+- **Contacto:** acceso directo a los canales de comunicación mediante WhatsApp.
+- **Redes sociales:** acceso al perfil institucional de Instagram.
+
+## 3. Tecnologías utilizadas
+
+El proyecto utiliza tecnologías web estándar, priorizando la simplicidad, el rendimiento y la facilidad de mantenimiento.
+
+- **HTML5:** estructura semántica y organización del contenido.
+- **CSS3:** diseño visual, estilos personalizados, diseño adaptable y efectos de presentación.
+- **JavaScript:** funcionalidades interactivas, navegación móvil y elementos dinámicos.
+- **Google Maps:** integración del mapa de ubicación.
+- **WhatsApp:** canal de contacto directo.
+- **Instagram:** integración mediante enlaces externos a contenidos audiovisuales.
+- **Google Fonts:** utilización de las familias tipográficas DM Sans y Playfair Display.
+- **Git y GitHub:** control de versiones y gestión del código fuente.
+- **GitHub Pages:** publicación y alojamiento del sitio web.
+
+## 4. Estructura del proyecto
+
+```text
+diaz-gorbolino-web/
+│
+├── index.html       # Estructura principal del sitio
+├── styles.css       # Estilos y diseño visual
+├── script.js        # Funcionalidades e interacciones
+├── favicon.png      # Icono del sitio web
+├── favicon.ico      # Icono compatible con navegadores
+└── README.md        # Documentación del proyecto
+```
+
+## 5. Diseño y experiencia de usuario
+
+El desarrollo contempla los siguientes criterios:
+
+- Diseño responsive para computadoras, tablets y teléfonos móviles.
+- Navegación clara mediante menú principal.
+- Acceso directo a WhatsApp desde diferentes secciones.
+- Identidad visual coherente con el perfil institucional del estudio.
+- Jerarquía visual orientada a facilitar la lectura.
+- Integración de contenidos externos sin sobrecargar la carga inicial de la página.
+- Optimización de recursos y estructura para una navegación fluida.
+
+## 6. Instalación y ejecución local
+
+Para ejecutar el proyecto en un entorno local:
+
+1. Clonar el repositorio:
+
+```bash
+git clone https://github.com/jematgo/diaz-gorbolino-web.git
+```
+
+2. Ingresar al directorio:
+
+```bash
+cd diaz-gorbolino-web
+```
+
+3. Abrir el archivo `index.html` en un navegador web.
+
+También se puede utilizar la extensión Live Server de Visual Studio Code para visualizar los cambios durante el desarrollo.
+
+## 7. Publicación y mantenimiento
+
+El proyecto utiliza GitHub como plataforma de control de versiones y GitHub Pages para su publicación.
+
+Los cambios se gestionan mediante commits y actualizaciones de la rama principal (`main`).
+
+Para enviar modificaciones al repositorio:
+
+```bash
+git add .
+git commit -m "Descripción de los cambios"
+git push origin main
+```
+
+La publicación se actualiza mediante el proceso de despliegue configurado en GitHub Pages.
+
+## 8. Identidad institucional
+
+**Díaz & Gorbolino — Estudio Jurídico**
+
+Especialización: Derecho laboral argentino.
+
+Sitio web: https://diazgorbolino.com/
+
+Instagram: https://www.instagram.com/diazgorbolino.abogados/
+
+---
+
+_Proyecto de desarrollo web institucional. Diseño, estructura y funcionalidades orientados a fortalecer la presencia digital del estudio jurídico y mejorar la comunicación con sus potenciales clientes._
